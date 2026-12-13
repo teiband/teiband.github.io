@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thomas Eiband, PhD</title>
+<meta name="description" content="Thomas Eiband, PhD. Robotics and physical AI: force-based mechanical assembly, cobots for manufacturing, physical human-robot interaction, imitation learning, agentic and physical AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fafafa;--ink:#16181d;--mute:#5d6470;--accent:#d0103a;--line:#e3e5e9;--card:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+/* Hero */
+header{padding:88px 0 56px;border-bottom:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:168px 1fr;gap:44px;align-items:center}
+.portrait{width:168px;height:168px;border-radius:50%;overflow:hidden;background:#eceef1;border:1px solid var(--line);display:grid;place-items:center}
+.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.portrait .initials{font-size:54px;font-weight:700;font-stretch:115%;color:#9aa0aa;letter-spacing:.02em}
+h1{font-size:clamp(34px,5vw,54px);font-stretch:115%;line-height:1.04;margin:0 0 10px;letter-spacing:-.015em}
+.role{font-size:clamp(18px,2.2vw,21px);color:var(--accent);font-weight:600;margin:0 0 18px}
+.intro{color:var(--mute);margin:0 0 24px;max-width:640px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.links a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);text-decoration:none;font-size:15px;font-weight:600;transition:border-color .15s}
+.links a:hover,.links a:focus-visible{border-color:var(--ink)}
+.links svg{width:17px;height:17px;fill:currentColor}
+
+/* Sections */
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);font-weight:700;margin:0 0 22px}
+.focus{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:0;padding:0;list-style:none}
+.focus li{background:var(--card);border:1px solid var(--line);padding:16px 18px;font-weight:600;line-height:1.35}
+.focus li span{display:block;font-weight:400;color:var(--mute);font-size:15px;margin-top:4px}
+
+.demos-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.demos-head h2{margin:0}
+.demos-head a{font-weight:600;font-size:15px;text-decoration:none;border-bottom:1px solid currentColor}
+.demos-intro{color:var(--mute);margin:-8px 0 24px;max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+a.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .15s,transform .15s}
+a.card:hover,a.card:focus-visible{border-color:var(--ink);transform:translateY(-2px)}
+a.card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-bottom:1px solid var(--line)}
+.card .body{padding:12px 14px 16px}
+.card h3{font-size:17px;font-stretch:110%;margin:0 0 4px;line-height:1.25}
+.card p{margin:0;color:var(--mute);font-size:14px;line-height:1.45}
+
+footer{padding:32px 0 48px;color:var(--mute);font-size:14px}
+
+@media (max-width:640px){
+  header{padding:56px 0 40px}
+  .hero{grid-template-columns:1fr;gap:24px}
+  .portrait{width:120px;height:120px}
+  .portrait .initials{font-size:40px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hero">
+    <!-- Portrait: put a square photo at img/portrait.jpg; the initials show until it exists. -->
+    <div class="portrait">
+      <img src="img/portrait.jpg" alt="Portrait of Thomas Eiband" onerror="this.remove()" hidden onload="this.hidden=false;var i=this.parentNode.querySelector('.initials');if(i)i.remove()">
+      <span class="initials" aria-hidden="true">TE</span>
+    </div>
+    <div>
+      <h1>Thomas Eiband, PhD</h1>
+      <p class="role">Enthusiastic about Robotics and Physical AI</p>
+      <p class="intro">I work on robots that handle real parts with a sense of touch: force-based mechanical assembly, collaborative robots for manufacturing, physical human-robot interaction and imitation learning, together with agentic and physical AI.</p>
+      <ul class="links">
+        <li><a href="https://www.linkedin.com/in/thomas-eiband-aa357094/" rel="me noopener" target="_blank">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a></li>
+        <li><a href="https://scholar.google.com/citations?user=FpVK3pkAAAAJ" rel="me noopener" target="_blank">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.84 3.92A8.96 8.96 0 0 1 12 9.98c2.93 0 5.53 1.4 7.16 3.44L24 9.5 12 0z"/></svg>Google Scholar</a></li>
+        <li><a href="https://github.com/teiband" rel="me noopener" target="_blank">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg>GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>Focus</h2>
+      <ul class="focus">
+        <li>Force-based mechanical assembly<span>Contact-rich insertion, snap-fits and wiring guided by force and touch.</span></li>
+        <li>Cobots for manufacturing<span>Collaborative robots that are quick to set up on the shop floor.</span></li>
+        <li>Physical human-robot interaction<span>Robots that work safely and intuitively alongside people.</span></li>
+        <li>Imitation learning<span>Teaching skills by demonstration instead of code.</span></li>
+        <li>Agentic and physical AI<span>AI that plans, acts and learns in the physical world.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="demos">
+    <div class="wrap">
+      <div class="demos-head">
+        <h2>Tech demos</h2>
+        <a href="tech-demos/">All demos &rarr;</a>
+      </div>
+      <p class="demos-intro">Interactive 3D episodes of contact-rich robot assembly that run in the browser. Each one shows sensing, guarded moves and force readouts step by step.</p>
+      <div class="grid">
+        <a class="card" href="tech-demos/cabinet/">
+          <img src="tech-demos/img/cabinet.jpg" alt="Electrical cabinet with DIN rail, breaker, contactor and wires laid through the ducts" loading="lazy">
+          <div class="body"><h3>Electrical cabinet assembly</h3><p>Two UR5e mount a DIN rail, snap on devices and wire push-in terminals.</p></div>
+        </a>
+        <a class="card" href="tech-demos/cable-harness/">
+          <img src="tech-demos/img/cable-harness.jpg" alt="Finished Y-shaped cable harness between three housings" loading="lazy">
+          <div class="body"><h3>Y-shaped cable harness</h3><p>Bimanual wire picking and contact insertion with spiral search below 5 N.</p></div>
+        </a>
+        <a class="card" href="tech-demos/snap-fit/">
+          <img src="tech-demos/img/snap-fit.jpg" alt="Gripper pressing a snap-fit cover onto a housing" loading="lazy">
+          <div class="body"><h3>Snap-fit cover assembly</h3><p>Bin picking with a wrist camera, then tilt-and-touch placement until the hooks click.</p></div>
+        </a>
+        <a class="card" href="tech-demos/capacitor/">
+          <img src="tech-demos/img/capacitor.jpg" alt="UR5 inserting a capacitor into a board" loading="lazy">
+          <div class="body"><h3>Capacitor insertion</h3><p>Touch calibration of the in-hand pose, then insertion of a two-leg THT capacitor.</p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; <span id="y">2026</span> Thomas Eiband</div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
